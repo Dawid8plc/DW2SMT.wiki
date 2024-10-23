@@ -44,3 +44,5 @@ Language=MyLang.dw2lang
 ```
 
 The moment you get in-game you should see your brand new language!
+
+![image](https://github.com/user-attachments/assets/9c27e58d-9969-44f7-b8c9-43c4f46b9206)
